@@ -1,0 +1,14 @@
+[workspace]
+members = ["years/*"]
+resolver = "3"
+
+[package]
+name = "adventofcode"
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+adventofcode = { path = "." }
+
+[dependencies]
+anyhow = "1.0.105"
