@@ -2,13 +2,15 @@ use std::{collections::BTreeMap, env, fs, path::PathBuf};
 
 use anyhow::anyhow;
 
+use crate::error::FestiveResult;
+
 const COLUMN_PADDING: usize = 3;
 
 pub trait Solution {
     const DAY: u8;
 
-    fn part1(input: &str) -> anyhow::Result<u64>;
-    fn part2(input: &str) -> anyhow::Result<u64>;
+    fn part1(input: &str) -> FestiveResult<u64>;
+    fn part2(input: &str) -> FestiveResult<u64>;
 }
 
 pub trait Solvable: Solution {
